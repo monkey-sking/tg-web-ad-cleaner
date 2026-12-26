@@ -1,0 +1,12 @@
+{
+  "name": "tg-web-ad-cleaner",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Telegram Web A/K smart ad cleaner (official sponsored + unofficial soft-ad folding with anti-false-positive rules)",
+  "scripts": {
+    "sync": "cp tg-web-ad-cleaner.user.js extension/content.js",
+    "check:sync": "cmp -s tg-web-ad-cleaner.user.js extension/content.js",
+    "test": "npm run check:sync && node --check tg-web-ad-cleaner.user.js && node tests/backtest.mjs"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+*.log
+
+# Local private/third-party channel samples (never commit)
+tests/fixtures/*.local.json
+tests/fixtures/channels_sample.json

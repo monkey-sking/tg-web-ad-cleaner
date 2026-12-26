@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Telegram Web 智能去广告",
+  "version": "1.0.1",
+  "description": "支持 Telegram Web A (/a/) 与 Web K (/k/)：隐藏官方赞助广告、折叠频道非官方软广/硬广/置顶广告，内置签名尾巴剥离与多特征防误杀机制。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.telegram.org/a/*",
+        "https://web.telegram.org/k/*",
+        "https://web.telegram.org/"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
